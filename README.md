@@ -21,7 +21,7 @@
 </a>
 
 
-<a href="https://www.instagram.com/mr_nayak.21/">
+<a href="https://www.instagram.com/nitya_nayak_02/">
   <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 
