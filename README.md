@@ -1,92 +1,109 @@
-<link href="style.css" rel="stylesheet"></link>
+&#x20;\<!-- NEON GREEN DEVELOPER PROFILE -->
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=poppins&pause=1000&color=1976D2&center=true&vCenter=true&lines=%3CHello+World%2C+Nitya+here!%2F%3E)
+\<div align="center">
 
-<!-- Followers -->
-![GitHub followers](https://img.shields.io/github/followers/nityanayak?style=flat&label=FOLLOWERS) <img src="https://komarev.com/ghpvc/?username=nityanayak&label=PROFILE VIEWS  &color=red&style=flat" alt="Nityaranjan Nayak"/>
+\<img src="assets/github-banner.png" width="100%" alt="Nitya - Developer Profile Banner" />
 
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=00FF66&center=true&vCenter=true&width=700&lines=Java+Full+Stack+Developer;React+Native+Developer;Spring+Boot+%7C+React+%7C+TypeScript;Code.+Learn.+Build.+Repeat](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=23\&duration=3000\&pause=1000\&color=00FF66\&center=true\&vCenter=true\&width=700\&lines=Java+Full+Stack+Developer;React+Native+Developer;Spring+Boot+%7C+React+%7C+TypeScript;Code.+Learn.+Build.+Repeat)." />
 
+\<br/>
 
-- 👨‍💻 I’m currently working on my **ReactJS** and **Java**.
-- 🤯 I’m currently learning advanced **SpringBoot**
-- 🤩 I’m looking to collaborate on **Full stack Java** Projects
-- 👨‍🏭 **Computer Science Graduate** and **Software Developer** 
+\<img src="[https://komarev.com/ghpvc/?username=nityanayak&label=PROFILE+VIEWS&color=00FF66&style=for-the-badge](https://komarev.com/ghpvc/?username=nityanayak\&label=PROFILE+VIEWS\&color=00FF66\&style=for-the-badge)" />
+\<img src="[https://img.shields.io/github/followers/nityanayak?label=FOLLOWERS&style=for-the-badge&color=00FF66](https://img.shields.io/github/followers/nityanayak?label=FOLLOWERS\&style=for-the-badge\&color=00FF66)" />
 
+\</div>
 
-<a href="https://www.linkedin.com/in/nityaranjan-nayak/">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/> 
- </a> 
-<a href="mailto:nityanayak7220@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+---
 
+## 🟢 About Me
 
-<a href="https://www.instagram.com/nitya_nayak_02/">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
+Hey! I'm **Nityaranjan Nayak**, a Computer Science graduate and Software Developer.
 
+- 💻 Java Full Stack & React Native Developer.
+- ⚙️ Building applications using Java, Spring Boot and React Native.
+- 📱 Experienced in cross-platform mobile application development.
+- 🌱 Exploring Microservices, advanced Spring Boot and scalable architectures.
+- 🚀 Interested in creating real-world software solutions.
+- 🤝 Open to collaboration and new opportunities.
 
+---
 
+## ⚡ Tech Stack
 
+\<div align="center">
 
-# **About me** :
+**Programming Languages**
 
-- I dig up 🕵️‍♀️real-world problems🌍and **find solutions** for them.
-- I 😍love to **create and modify new products** and **projects**👨‍💻.
-- I focus on my **problem-solving skill** and trend awareness🕵️‍♀️.
-- I **build** java *projects*🤺.
-- I 👨‍🏫love to **share** my **knowledge** and **experience** in **workshops** organized for students.
-- Always excited and ready to **learn new skills👨‍🎓**.
+\<img src="[https://skillicons.dev/icons?i=java,js,ts,html,css](https://skillicons.dev/icons?i=java,js,ts,html,css)" />
 
-<!-- Heruko Application Error - Contribution Graph
-[![Jiganesh's github activity graph](https://activity-graph.herokuapp.com/graph?username=jiganesh&theme=xcode&bg_color=0D1117&color=5BCDEC&line=5BCDEC&point=FFFFFF&hide_border=true)](https://github.com/Jiganesh)
- -->
+**Backend Development**
 
+\<img src="[https://skillicons.dev/icons?i=spring,hibernate,maven](https://skillicons.dev/icons?i=spring,hibernate,maven)" />
 
+**Frontend & Mobile**
 
-## **Languages and Tools**<!-- https://github.com/Ileriayo/markdown-badges -->
-<p>
+\<img src="[https://skillicons.dev/icons?i=react,redux,tailwind,bootstrap,expo](https://skillicons.dev/icons?i=react,redux,tailwind,bootstrap,expo)" />
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40px" height="40px">
+**Database & Tools**
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40px" height="40px">
+\<img src="[https://skillicons.dev/icons?i=mysql,oracle,git,github,vscode,eclipse,postman](https://skillicons.dev/icons?i=mysql,oracle,git,github,vscode,eclipse,postman)" />
 
-<img src ="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original-wordmark.svg" width="40px" height="40px" >
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width=40px heigth=50px > &nbsp 
+\</div>
 
-<img src ="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-plain.svg" width="40px" height="40px"> 
-&nbsp
+---
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original-wordmark.svg" width="40px" height="40px"> 
-&nbsp
+## 💚 GitHub Contribution Activity
 
-<img src ="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original-wordmark.svg" width="35px" height="35px">
-</p>
+\<div align="center">
 
+\<img src="[https://ghchart.rshah.org/00FF66/nityanayak](https://ghchart.rshah.org/00FF66/nityanayak)" alt="Nitya's Green GitHub Contribution Graph" width="100%" />
 
-<a href="https://github.com/Jiganesh" title="Redirects to github page">
-<!--<img width="53%" src="https://leetcard.jacoblin.cool/subrat_ojha" /></a>-->
+\</div>
 
+---
 
+## 📊 GitHub Statistics
 
-## **Wanna know more about me?** 
-**Send me an email** :nityanayak7220@gmail.com
+\<div align="center">
 
-<!--<a href="https://subrat.sayout.net/">
-	<img src= "https://img.shields.io/badge/Send Anonymous Messages-664E6B?style=for-the-badge&logo=googlemessages&logoColor=white">
-</a>-->
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=nityanayak&show_icons=true&theme=chartreuse-dark&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=nityanayak\&show_icons=true\&theme=chartreuse-dark\&hide_border=true\&count_private=true)" />
 
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=nityanayak&layout=compact&theme=chartreuse-dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=nityanayak\&layout=compact\&theme=chartreuse-dark\&hide_border=true)" />
 
+\<br/>
 
+\<img width="65%" src="[https://streak-stats.demolab.com?user=nityanayak&theme=chartreuse-dark&hide_border=true](https://streak-stats.demolab.com?user=nityanayak\&theme=chartreuse-dark\&hide_border=true)" />
 
+\</div>
 
+---
 
-</p>
+## 🐍 Contribution Snake
 
+\<div align="center">
 
-<!--Future Improvements
+\<img src="[https://raw.githubusercontent.com/nityanayak/nityanayak/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/nityanayak/nityanayak/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="Contribution Snake" />
 
+\</div>
 
+---
 
+## 🌐 Let's Connect
 
--->
+\<div align="center">
+
+\<a href="[https://www.linkedin.com/in/nityaranjan-nayak/](https://www.linkedin.com/in/nityaranjan-nayak/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-00CC66?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-00CC66?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+\</a>
+
+\<a href="mailto\:nityanayak7220\@gmail.com"> \<img src="[https://img.shields.io/badge/Gmail-Contact-00CC66?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact-00CC66?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
+
+\<a href="[https://www.instagram.com/nitya_nayak_02/](https://www.instagram.com/nitya_nayak_02/)"> \<img src="[https://img.shields.io/badge/Instagram-Follow-00CC66?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Follow-00CC66?style=for-the-badge\&logo=instagram\&logoColor=white)" /> \</a>
+
+\<br/>\<br/>
+
+### 💚 Code. Learn. Build. Repeat.
+
+*Dream Big • Build Better • Grow Together*
+
+\</div>
